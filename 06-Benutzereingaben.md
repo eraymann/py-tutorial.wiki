@@ -1,4 +1,4 @@
-Bravo, ihr habt eure ersten eigenständig laufenden Programme geschrieben! Es ist aber – mit Verlaub – noch sehr langweilig, da es im Ablauf sehr starr ist und der Benutzer keine Möglichkeit hat, mit der Software zu interagieren.  
+Ihr habt eure ersten eigenständig laufenden Programme geschrieben. Es ist aber – mit Verlaub – noch sehr langweilig, da es im Ablauf sehr starr ist und der Benutzer keine Möglichkeit hat, mit der Software zu interagieren.  
 
 Ein Skript beginnt meistens mit der Variablendeklaration und -initialisierung. Häufig möchten die Variablenwerte nicht fix als Konstanten ins Skript integriert, sondern dynamisch vom Benutzer eingegeben werden. Diese so genannten Parameter können auf zwei Arten dem Skript übergeben werden:  
 1. Der Benutzer kennt die benötigten Parameter und gibt die Werte an, _bevor_ er das Skript startet  
