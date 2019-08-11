@@ -22,7 +22,7 @@ In der Einleitung stand, dass Python eine interpretierte Sprache ist. Dies bedeu
 > 
 > Suche im Windows-Startmenu nach _Python command line_ und starte die Kommandozeile.  
 > ![startmenu](https://github.com/eraymann/py-tutorial/blob/master/screenshots/startmenu.png)
-> ![startmenu](https://github.com/eraymann/py-tutorial/blob/master/screenshots/commandline.png)
+> ![commandline](https://github.com/eraymann/py-tutorial/blob/master/screenshots/commandline.png)
 > 
 > Nun können wir unsere Anweisungen in Textform eingeben.
 > Tippe nacheinander folgende Befehle ein, bestätige jeweils mit Enter.

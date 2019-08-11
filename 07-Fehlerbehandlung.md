@@ -3,7 +3,8 @@ Um zu verhindern, dass ein Skript abstürzt, weil der Benutzer eine falsche Eing
 try:
     1 / 0
 except Exception as e:
-    print(e)
+    print("Division durch null ist verboten!")
+    print(e)  # Fehlermeldung des Systems
 finally:
     print("Ich werde auf jeden Fall ausgefuehrt")
 ```
