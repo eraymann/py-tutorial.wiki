@@ -1,7 +1,9 @@
+# Dienste
 Im Internet finden sich unendlich viele Daten und Dienste, die wir downloaden oder anzapfen können, um eine bestimmte Anforderung zu lösen.  
 
 In der GIS-Welt müssen z.B. häufig Koordinaten von einem System in ein anderes umgerechnet werden. Den Algorithmus zur Transformation müssen wir nicht selber entwickeln, sondern können dazu einen Dienst im Internet nutzen.  
 
+# Requests
 Die swisstopo stellt z.B. einen Dienst (Service) zur Verfügung, mit dem solche Koordinatentransformationen vorgenommen werden können.
 https://www.swisstopo.admin.ch/de/karten-daten-online/calculation-services/m2m.html  
 
@@ -18,7 +20,11 @@ Wir basteln die URL mit den Parametern zusammen zusammen und verwenden Variablen
 
 ***
 _Für die Kommunikation mit dem Internet ist das Modul `requests` bestens geeignet.  
-Dieses ist nicht im Standardpaket von Python enthalten und muss zuerst installiert werden._
+Dieses ist nicht im Standardpaket von Python enthalten und muss zuerst installiert werden._  
+
+_Innerhalb des Bundesnetzes müssen noch ein par Hürden überwunden werden, bis wir ins Internet kommen._  
+_So muss ein Proxy angegeben werden und die Verschlüsselungsprüfung explizit ausgeschaltet werden._  
+_Im Beispielcode sind diese Stellen mit Kommentaren markiert._
 ***
 
 ```python
@@ -27,8 +33,8 @@ import requests
 e = 2600000
 n = 1200000
 
-# Der Proxy wird innerhalb des Bundesnetzes benötigt, um überhaupt ins Internet zu kommen
-proxy = "http://proxy-bvcol.admin.ch:8080"
+# nur innerhalb des Bundesnetzes nötig
+proxy = "https://proxy-bvcol.admin.ch:8080"
 proxy_dict = {"http": proxy,
               "https": proxy}
 
@@ -38,8 +44,10 @@ parameter = {"easting": e,
              "northing": n,
              "format": "json"}
 
-response = requests.get(url=service, params=parameter, proxies=proxy_dict,
-                        verify=False)  # die Parameter proxies und verify sind nur innerhalb des Bundesnetzes nötig
+response = requests.get(url=service, 
+                        params=parameter, 
+                        proxies=proxy_dict,  # nur innerhalb des Bundesnetzes nötig
+                        verify=False)  # nur innerhalb des Bundesnetzes nötig
 result = response.json()
 
 print(result["easting"])
