@@ -9,7 +9,7 @@ _Python enthält weitere Module für Datum und Zeit, wie `datetime` oder `calend
 Berechnungen mit Zeit und Datum können sehr kompliziert sein. In vielen Programmiersprachen hat man sich deshalb darauf geeinigt, einen Zeitpunkt anhand der verstrichenen Sekunden seit dem 1. Januar 1970 (**since the Epoch**) anzugeben.  
 Auf diese Weise lassen sich verschiedene Zeiten und Zeitdifferenzen am einfachsten berechnen.  
 
-# Zeit Tupel
+# Zeit-Tupel
 In Python gibt es zudem das Zeit-Tupel, das immer aus den folgenden neun Elementen besteht:
 - die ersten drei Elemente (0 bis 2) liefern Jahr, Monat und Tag
 - die nächsten drei Elemente (3 bis 5) liefern Stunde, Minute und Sekunde
