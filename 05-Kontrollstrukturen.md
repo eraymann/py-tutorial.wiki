@@ -17,6 +17,7 @@ _Den eingerückten Codeabschnitt nennt man **Anweisungsblock**. Dieser ist immer
 _Python ist hier sehr strikt und verzeiht es nicht, wenn diese Regel nicht eingehalten wird. Zum Glück unterstützt uns hier die IDE._
 ***
 
+## `for`-Schleifen
 Das Beispiel oben nennt man `for`-Schleife, da der Schleifendurchlauf **für eine bestimmte Anzahl Elemente** ausgeführt wird.  
 Die Anzahl Elemente ergibt sich aus der Listenlänge.
 
@@ -28,6 +29,7 @@ Die Anzahl Elemente ergibt sich aus der Listenlänge.
 > _Tipp_:  
 > Innerhalb eines Anweisungsblocks können wir auf Variablen von ausserhalb des Blocks zugreifen und diese verändern. Dazu wird eine Variable vor dem Block initialisiert (z.B. `summe = 0`) und dieser Wert bei jedem Schleifendurchlauf um die aktuelle Zahl erhöht.
 
+## `while`-Schleife
 Häufig gibt es auch den Fall, dass wir zu Beginn nicht genau wissen, wie oft eine Anweisung ausgeführt werden soll. Die Anzahl Durchläufe hängt dann von einer Bedingung ab.
 
 ```python
