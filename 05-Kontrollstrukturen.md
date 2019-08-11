@@ -1,6 +1,6 @@
 Mit Kontrollstrukturen wird der Programmablauf über Wiederholungen und Verzweigungen gesteuert.
 
-# Schleifen
+# Wiederholungen
 Schleifen (_loops_) erlauben, Listen effizient abzuarbeiten. Beim sogenannten Iterieren wird eine bestimmte Operation **für jedes Element in einer Liste einmal** ausgeführt.
 
 ```python
