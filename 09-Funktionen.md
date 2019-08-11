@@ -1,5 +1,7 @@
 Wie ein Skript als Ganzen dazu dient, wiederkehrende Aufgaben zu automatisieren, dienen Funktionen dazu wiederkehrende Anweisungsfolgen innerhalb des Skripts zu bündeln.  
 Das tönt komplizierter als es ist, und wir sind bisher auch schon zahlreichen Funktionen begegnet.
+
+# Syntax
 Die **Syntax**, das heisst die Grammatik der Programmiersprache, sieht allgemein so aus:
 ```
 objekt.funktion(parameter)
@@ -10,13 +12,12 @@ Ein konkretes Beispiel:
 ```
 Das Objekt ist in diesem Fall der String `"hello world"`, die Funktion heisst `replace()` und benötigt zwei Parameter.  
 
-### Built-ins
+# Built-ins
 Für die verschiedensten Objektarten bietet Python zahlreiche vorgefertigte Funktionen (**built-in**) an, z.B. `.sum()`, `.upper()`, `.open()`, `.append()` u.v.m.  
 
 Wenn eine Funktion keine Parameter benötigt, müssen die Klammern trotzdem geschrieben werden. 
 
-### Eigene Funktionen
-
+# Eigene Funktionen
 Häufig kommt es vor, dass für ein ganz spezifisches Problem noch keine Funktion zur Verfügung steht. Mit Python können wir massgeschneiderte Funktionen selber programmieren.
 ```python
 # Definition
