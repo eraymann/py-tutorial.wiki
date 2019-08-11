@@ -1,6 +1,7 @@
 # Python Tutorial
 
 ## Inhalt
+[Einleitung](#Einleitung)
 
 ## Einleitung
 Python ist eine einfach zu lernende, aber mächtige Programmiersprache mit einer eleganten Syntax. Als **interpretierte Sprache** ist sie sowohl für Skripte als auch für die Erweiterung von anpassbaren Applikationen hervorragend geeignet.  
@@ -27,8 +28,8 @@ In der Einleitung stand, dass Python eine interpretierte Sprache ist. Dies bedeu
 > **Übung: Erste Schritte**  
 > 
 > Suche im Windows-Startmenu nach _Python command line_ und starte die Kommandozeile.  
-> ![startmenu](screenshots/startmenu.PNG)
-> ![startmenu](screenshots/commandline.PNG)
+> ![startmenu](https://github.com/eraymann/py-tutorial/blob/master/screenshots/startmenu.PNG)
+> ![startmenu](https://github.com/eraymann/py-tutorial/blob/master/screenshots/commandline.PNG)
 > 
 > Nun können wir unsere Anweisungen in Textform eingeben.
 > Tippe nacheinander folgende Befehle ein, bestätige jeweils mit Enter.
@@ -724,7 +725,7 @@ class Widgets:
 # Programm ausführen
 Widgets()
 ```
-![widgets](screenshots/widgets.PNG)
+![widgets](https://github.com/eraymann/py-tutorial/blob/master/screenshots/widgets.PNG)
 
 ***
 _Im Beispiel oben haben wir die Widgets einfach nacheinander ins Hauptfenster gepackt (oder zuerst in ein `frame` verschachtelt), dabei die Abstände zu umliegenden Widget angegeben (`padx`, `pady`) und die Ausrichtung über `side` gesteuert._ 
@@ -749,7 +750,7 @@ _Komplexere Layouts sind mit dem `grid`-Pattern möglich, wir beschränken uns a
 > `font=("Arial", 100)`
 >
 > _Beispiel:_  
-> ![sehtest](screenshots/visual.PNG)
+> ![sehtest](https://github.com/eraymann/py-tutorial/blob/master/screenshots/visual.PNG)
  
 ## Form vs. Funktionalität
 Widgets dienen hauptsächlich der Benutzerinteraktion. Wir müssen also lernen, wie wir den Zustand und/oder die Eigenschaften eines Widgets je nach Interaktion abgreifen und/oder manipulieren können.  
@@ -827,9 +828,9 @@ _Es ist aber niemand böse, wenn diese Begriffe gleichwertig verwendet werden._
 
 >
 > _Beispiel:_  
-> ![off](screenshots/light_off.PNG) 
+> ![off](https://github.com/eraymann/py-tutorial/blob/master/screenshots/light_off.PNG) 
 >
-> ![on](screenshots/light_on.PNG)
+> ![on](https://github.com/eraymann/py-tutorial/blob/master/screenshots/light_on.PNG)
 
 ## Events
 Ein Event wird üblicherweise durch den Benutzer ausgelöst, wenn er z.B. mit der Maus einen Button klickt, eine bestimmte Tastenkombination drückt o.ä.  
