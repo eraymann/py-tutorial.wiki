@@ -8,13 +8,13 @@ woche = ['Montag', 'Dienstag', 'Mittwoch', 'Donnerstag', 'Freitag']
 ```
 
 Auch für Listen gibt es zahlreiche mögliche Operationen. In der Liste ``woche`` fehlen der Samstag und der Sonntag. Im Beispiel sehen wir dies sofort, doch in einem grösseren Skript ist es manchmal sinnvoll zu prüfen, ob ein bestimmtes Element in einem Array vorhanden ist:
-```
+```python
 'Sonntag' in woche
 ```
 
 Wir fügen das Wochenende noch hinzu:
 
-```
+```python
 woche.append('Samstag')
 woche.append('Sonntag')
 ```
@@ -25,20 +25,20 @@ Ein Eintrag in einer Liste kann auch direkt angesprochen werden, wenn wir seine 
 _Da in Programmiersprachen die Nummerierung nicht bei eins, sondern bei **null** beginnt, hat der Mittwoch den Index 2._
 ***
 
-```
+```python
 woche[2]
 ```
 
 Natürlich lassen sich Listen auch sortieren. Wir überschreiben die Variable woche mit einer sortierten Liste der Wochentage.
 
-```
+```python
 woche = sorted(woche)
 ```
 
 An Indexposition 2 steht nun nicht mehr der Mittwoch, sondern der Freitag. 
 Aus einer Liste entfernt werden könne Einträge über ihre Indexposition oder über ihren Wert:
 
-```
+```python
 woche.pop(2)  # entfernt den Eintrag mit Index 2, also den Freitag
 woche.remove('Mittwoch')  # entfernt den Mittwoch
 ```
@@ -51,13 +51,13 @@ lt = sorted('swisstopo')
 
 # Set
 Eine Liste kann mehrere identische Elemente haben. Die einfachste Möglichkeit, Duplikate aus einer Liste zu entfernen, ist sie in ein Set umzuwandeln. Ein Set ist im Gegensatz zu einer Liste weniger dynamisch und lässt keine doppelten Einträge zu.
-```
+```python
 lt = set(lt)
 ```
 
 Nun können wir beispielsweise bestimmen, wie viele verschiedene Buchstaben im Wort swisstopo vorkommen:
 
-```
+```python
 len(lt)
 ```
 
@@ -88,7 +88,7 @@ anreden = {'de':'hoi', 'fr':'salut', 'it':'ciao'}
 
 Alle Elemente in einem Dictionary können spezifisch abgefragt werden:
 
-```
+```python
 anreden['it']  # liefert den für den Key 'it' hinterlegten Wert
 anreden.keys()  # liefert eine Liste mit allen Schlüsselwörtern
 anreden.values()  # Liste mit allen Werten
