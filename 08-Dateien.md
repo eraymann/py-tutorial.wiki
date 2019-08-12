@@ -33,11 +33,11 @@ _In die allererste Zeile des Scripts exakt folgende Zeile einfügen:_
 > 
 > 1. Erzeuge eine neue Textdatei mit dem Namen `personen.txt`.
 > 2. Schreibe einige Personen in die Liste im Format _Vorname_ _Nachname_.
-> 4. Versuche zuerst, die Namen aus der Datei `personen.txt` zu laden und nur die Vornamen auf dem Bildschirm zu zeigen
-> 5. Wenn das klappt, schreibe die Vornamen in alphabetischer Reihenfolge in die Datei `vornamen_alphabetisch.txt` zu schreiben.
+> 4. Versuche zuerst, die Namen aus der Datei `personen.txt` zu laden und nur die Nachnamen auf dem Bildschirm zu zeigen
+> 5. Wenn das klappt, schreibe die Nachnamen in alphabetischer Reihenfolge in die Datei `nachnamen_alphabetisch.txt` zu schreiben.
 > 
 > _Tipps:_
-> - Schritt 1 und 2 kannst du auch manuell ohne Programmieren machen.
+> - Schritt 1 und 2 kannst du auch manuell ohne Programmieren machen, oder du lädst die Datei hier herunter:  https://raw.githubusercontent.com/eraymann/py-tutorial/master/resources/personen.txt
 > - Nutze `.strip()` um Zeilenumbrüche zu eliminieren.
 > - Mit `.split(" ")` können Vor- und Nachname in ein Tupel mit zwei Einträgen aufgeteilt werden, die nachher über ihren Index `[]` angesprochen werden können.
 >- `with open` mit dem Parameterwert `"w"` öffnet einen Schreibzugriff (**w**rite) auf eine Datei. Eine bestehende Datei wird überschrieben, eine neue automatisch angelegt.
