@@ -96,3 +96,9 @@ anreden.items()  # verschachtelte Liste mit Key/Value-Tupel
 ```
 
 Das letzte Beispiel zeigt, dass Listen, Sets und Dictionaries eng verwandt sind und vielseitig miteinander kombiniert und ineinander verschachtelt (nested) werden können.
+
+Falls ein neuer Eintrag in das Dictionary aufgenommen werden soll, geht das so:
+
+```python
+anreden['en'] = 'hello'
+```
