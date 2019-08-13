@@ -21,7 +21,61 @@ _Python ist hier sehr strikt und verzeiht es nicht, wenn diese Regel nicht einge
 Das Beispiel oben nennt man `for`-Schleife, da der Schleifendurchlauf **für eine bestimmte Anzahl Elemente** ausgeführt wird.  
 Die Anzahl Elemente ergibt sich aus der Listenlänge.
 
-> **Übung: `for`-Schleife**  
+> **Übung: Pyramide**  
+> `pyramide.py`
+>
+> - Versuche mit möglichst wenig Code folgende Muster auf dem Bildschirm anzuzeigen
+> - Nutze z.B. `'X' * 2` um das X zu vervielfachen
+> - Falls benötigt, ist `\n` ein Zeilenumbruch
+> - Versuche, die Höhe der Pyramiden über eine Variable festzulegen
+> ```
+> X
+> XXX
+> XXXXX
+> XXXXXXX
+> XXXXXXXXX
+> ```
+> ```
+>         X
+>       XXX
+>     XXXXX
+>   XXXXXXX
+> XXXXXXXXX
+> ```
+> 
+> ```
+>     X
+>    XXX
+>   XXXXX
+>  XXXXXXX
+> XXXXXXXXX
+> ```
+***
+> **Übung: Schachbrett**  
+> `schach.py`
+> * Versuche, die Bezeichnung der einzelnen Felder eines Schachbretts auf dem Bildschirm anzuzeigen
+>
+> _Achtung:_  
+> - Die Spalten sind alphabetisch **auf**steigend von `a` bis `h`
+> - Die Zeilen sind numerisch **ab**steigend von `8` bis `1`
+>
+> _Tipp:_  
+> - alle Buchstaben des Alphabets erhältst du z.B. so:
+> `abc = string.ascii_lowercase`
+> - nutze z.B. `sorted` mit `reverse=True` für absteigende Sortierung
+> 
+> _Beispiel:_  
+> ```
+> a8 b8 c8 d8 e8 f8 g8 h8 
+> a7 b7 c7 d7 e7 f7 g7 h7
+> a6 b6 c6 d6 e6 f6 g6 h6
+> a5 b5 c5 d5 e5 f5 g5 h5
+> a4 b4 c4 d4 e4 f4 g4 h4
+> a3 b3 c3 d3 e3 f3 g3 h3
+> a2 b2 c2 d2 e2 f2 g2 h2
+> a1 b1 c1 d1 e1 f1 g1 h1
+***
+> **Übung: Summe**  
 > `summe.py`
 >
 > Berechne mit einer `for`-Schleife die Summe der Elemente in der Liste `[1, 2, 3, 4, 5, 6]`.  
