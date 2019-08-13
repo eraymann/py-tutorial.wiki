@@ -26,10 +26,10 @@ Beispiel:
 ***
 
 ## Textoperatoren
-Texte (immer mit Hochkommata gekennzeichnet) können wir zusammenfügen (_concatenate_), in Grossbuchstaben umwandeln, Buchstaben austauschen oder einen Auszug (_substring_) davon anzeigen u.v.m.
+Texte (immer mit Hochkommata gekennzeichnet) können wir mit `+` zusammenfügen (_concatenate_), mit `*` vervielfachen, in Grossbuchstaben umwandeln, Buchstaben austauschen oder einen Auszug (_substring_) davon anzeigen u.v.m.
  
 ```python
-"text1" + "text2"[1:3] + "text3".upper()
+"text1"*4 + "text2"[1:3] + "text3".upper()
 
 text = "123456"
 zahl = 123456
