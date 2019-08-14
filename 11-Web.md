@@ -21,10 +21,15 @@ Wir basteln die URL mit den Parametern zusammen zusammen und verwenden Variablen
 ***
 _Für die Kommunikation mit dem Internet ist das Modul `requests` bestens geeignet.  
 Dieses ist nicht im Standardpaket von Python enthalten und muss zuerst installiert werden._  
+  
+_Öffne dazu in PyCharm 'File' > 'Settings', suche dort nach 'Project Interpreter' und klicke oben rechts auf das Plus_  
+![startmenu](https://github.com/eraymann/py-tutorial/blob/master/screenshots/project_interpreter.png)  
+Suche dann nach 'requests' und klicke unten links auf 'Install Package'  
+![startmenu](https://github.com/eraymann/py-tutorial/blob/master/screenshots/requests_install.png)  
 
-_Innerhalb des Bundesnetzes müssen noch ein par Hürden überwunden werden, bis wir ins Internet kommen._  
-_So muss ein Proxy angegeben werden und die Verschlüsselungsprüfung explizit ausgeschaltet werden._  
-_Im Beispielcode sind diese Stellen mit Kommentaren markiert._
+_Innerhalb des Bundesnetzes erscheinen u.U. Fehlermeldungen, und/oder das Package kann gar nicht installiert werden._  
+_Die Übungsleitung hilft euch gerne weiter._
+
 ***
 
 ```python
@@ -33,26 +38,23 @@ import requests
 e = 2600000
 n = 1200000
 
-# nur innerhalb des Bundesnetzes nötig
-proxy = "https://proxy-bvcol.admin.ch:8080"
-proxy_dict = {"http": proxy,
-              "https": proxy}
-
 service = "http://geodesy.geo.admin.ch/reframe/lv95towgs84"
 
 parameter = {"easting": e,
              "northing": n,
              "format": "json"}
 
-response = requests.get(url=service, 
-                        params=parameter, 
-                        proxies=proxy_dict,  # nur innerhalb des Bundesnetzes nötig
-                        verify=False)  # nur innerhalb des Bundesnetzes nötig
+response = requests.get(url=service, params=parameter)
 result = response.json()
 
 print(result["easting"])
 print(result["northing"])
 ```
+***
+_Auch beim Ausführen des Skriptes kann es innerhalb des Bundesnetzes zu Problemen kommen._  
+_Die Übungsleitung kann euch auch hier gerne helfen._
+***
+
 
 > **Übung: Koordinatentransformation**  
 > `koordinaten.py`
