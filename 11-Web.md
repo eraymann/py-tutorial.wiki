@@ -44,7 +44,7 @@ parameter = {"easting": e,
              "northing": n,
              "format": "json"}
 
-response = requests.get(url=service, params=parameter)
+response = requests.get(url=service, params=parameter, verify=False)
 result = response.json()
 
 print(result["easting"])
