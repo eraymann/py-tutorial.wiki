@@ -30,17 +30,17 @@ Die Anzahl Elemente ergibt sich aus der Listenlänge.
 > - Versuche, die Höhe der Pyramiden über eine Variable festzulegen
 > ```
 > X
+> XX
 > XXX
+> XXXX
 > XXXXX
-> XXXXXXX
-> XXXXXXXXX
 > ```
 > ```
->         X
->       XXX
->     XXXXX
->   XXXXXXX
-> XXXXXXXXX
+>     X
+>    XX
+>   XXX
+>  XXXX
+> XXXXX
 > ```
 > 
 > ```
