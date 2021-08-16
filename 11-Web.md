@@ -38,7 +38,7 @@ import requests
 e = 2600000
 n = 1200000
 
-service = "http://geodesy.geo.admin.ch/reframe/lv95towgs84"
+service = "https://geodesy.geo.admin.ch/reframe/lv95towgs84"
 
 parameter = {"easting": e,
              "northing": n,
