@@ -17,12 +17,13 @@ int(3.414)  # Fliesskommazahl anch Integer casten
 ***
 _Divisionen werden in Python 2 anders berechnet als in Python 3_:  
 
-`/` _ist immer eine Ganzzahldivision, ausser es ist ausdrücklich eine Fliesskommazahl beteiligt_  
-`//` gibt es gar nicht  
+Für Python 2 gilt:  
+`/` _ist immer eine Ganzzahldivision, ausser es ist ausdrücklich eine Fliesskommazahl beteiligt_
 
-Beispiel:  
+Beispiel für Python 2:  
 `5 / 2 = 2`  
 `5 / 2.0 = 2.5`  
+`5 // 2.0 = 2.0`
 ***
 
 ## Textoperatoren

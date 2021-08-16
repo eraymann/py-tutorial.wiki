@@ -2,7 +2,7 @@
 Python ist eine einfach zu lernende, aber mächtige Programmiersprache mit einer eleganten Syntax. Als **interpretierte Sprache** ist sie sowohl für Skripte als auch für die Erweiterung von anpassbaren Applikationen hervorragend geeignet.   
 
 ***
-_Dieses Tutorial behandelt Python in der Version 3.7. Einzelne Beispiele, insbesondere jene aus Kapitel Grafische Benutzeroberflächen sind nicht mit älteren Versionen (2.7.x) kompatibel._ 
+_Dieses Tutorial behandelt Python in der Version 3.9. Einzelne Beispiele, insbesondere jene aus Kapitel Grafische Benutzeroberflächen sind nicht mit älteren Versionen (2.7.x) kompatibel._ 
 ***
 
 # Prozesse 
@@ -44,7 +44,7 @@ In der Einleitung stand, dass Python eine interpretierte Sprache ist. Dies bedeu
 > `text1.replace('o', 'OO')`  
 > `text1.replace('o', 'O'*zahl1)`  
 > `round(zahl2, 0)`  
-> `int(zahl2) #hello world`  __
+> `int(zahl2) #hello world`  
 > `text2[2]`  
 > `TEXT2`  
 > `(text1 + text2)[3:-3]`  
